@@ -1,18 +1,23 @@
 /* Code Kudos site theme — shared across all pages.
-   Palette mirrors the Video Trimmer app: deep teal + WhatsApp-style green
-   accents on a warm off-white. */
+   Palette taken from the Code Kudos logo: turquoise-teal + slate gray-purple
+   interlocking rings on clean white. */
 
 :root {
-  --bg: #f7f4ee;
+  --bg: #f7f9fa;
   --surface: #ffffff;
-  --primary: #075e54;
-  --primary-dark: #054640;
-  --accent: #25d366;
-  --text: #1b2b27;
-  --muted: #64766f;
-  --border: #e3ddd1;
+  --teal: #3ec9b8;
+  --teal-dark: #189587;
+  --slate: #8b90a8;
+  --slate-dark: #565b73;
+  --slate-darker: #43485e;
+  --primary: var(--teal-dark);
+  --primary-dark: #11756a;
+  --accent: var(--teal);
+  --text: #2a2e3f;
+  --muted: #6e7388;
+  --border: #e2e6ec;
   --radius: 16px;
-  --shadow: 0 8px 24px rgba(7, 94, 84, 0.08);
+  --shadow: 0 8px 24px rgba(86, 91, 115, 0.1);
   --max: 1080px;
 }
 
@@ -50,7 +55,7 @@ a:hover {
 
 /* ---------- Header ---------- */
 .site-header {
-  background: var(--primary);
+  background: var(--slate-dark);
   color: #fff;
 }
 .site-header .wrap {
@@ -61,10 +66,20 @@ a:hover {
   padding-bottom: 18px;
 }
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-weight: 800;
   font-size: 20px;
   letter-spacing: 0.5px;
   color: #fff;
+}
+.brand img {
+  height: 36px;
+  width: auto;
+  background: #fff;
+  border-radius: 50%;
+  padding: 2px;
 }
 .brand:hover {
   text-decoration: none;
@@ -79,7 +94,7 @@ a:hover {
 
 /* ---------- Hero ---------- */
 .hero {
-  background: linear-gradient(160deg, var(--primary), var(--primary-dark));
+  background: linear-gradient(160deg, var(--slate-dark), var(--primary-dark));
   color: #fff;
   padding: 72px 0;
 }
@@ -106,6 +121,14 @@ a:hover {
   border-radius: 26px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
+.hero-logo {
+  width: 200px;
+  max-width: 40vw;
+  background: #fff;
+  border-radius: 24px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -119,10 +142,10 @@ a:hover {
 }
 .btn-accent {
   background: var(--accent);
-  color: #06351f;
+  color: #0c3a34;
 }
 .btn-accent:hover {
-  background: #1fbd5b;
+  background: #2fb3a3;
   text-decoration: none;
 }
 .btn-ghost {
@@ -146,7 +169,7 @@ section {
 section h2 {
   font-size: clamp(24px, 3.5vw, 34px);
   margin: 0 0 8px;
-  color: var(--primary);
+  color: var(--slate-dark);
 }
 .section-sub {
   color: var(--muted);
@@ -222,7 +245,7 @@ section h2 {
   height: 38px;
   border-radius: 50%;
   background: var(--accent);
-  color: #06351f;
+  color: #0c3a34;
   font-weight: 800;
   display: flex;
   align-items: center;
@@ -275,7 +298,7 @@ section h2 {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--primary-dark);
+  background: var(--slate-darker);
   color: rgba(255, 255, 255, 0.85);
   padding: 40px 0;
   font-size: 14px;
