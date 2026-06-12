@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Kudos — Apps & Coding Tutorials</title>
+    <meta
+      name="description"
+      content="Code Kudos builds simple, useful mobile apps and shares coding tutorials. Home of Video Trimmer for WhatsApp Status."
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="./">CODE KUDOS</a>
+        <nav class="nav">
+          <a href="#apps">Apps</a>
+          <a href="https://www.youtube.com/@codekudos" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://ko-fi.com/codekudos" target="_blank" rel="noopener">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="wrap">
+        <h1>Simple apps that get things done.</h1>
+        <p>
+          Code Kudos makes practical mobile tools and shares the code and
+          tutorials behind them. No clutter, no accounts, no nonsense.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-accent" href="#apps">See our apps</a>
+          <a
+            class="btn btn-ghost"
+            href="https://www.youtube.com/@codekudos"
+            target="_blank"
+            rel="noopener"
+            >Watch on YouTube</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="wrap">
+        <h2>Our apps</h2>
+        <p class="section-sub">Built to do one job well.</p>
+
+        <div class="card app-card">
+          <img src="assets/video-trimmer-icon.png" alt="Video Trimmer app icon" />
+          <div class="meta">
+            <h3>Video Trimmer for WhatsApp Status</h3>
+            <p>
+              Split a long video into ready-to-post 90-second clips and share
+              them to your WhatsApp status, one after another.
+            </p>
+            <a class="btn btn-accent" href="video-trimmer/">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" style="padding-top: 0">
+      <div class="wrap">
+        <h2>Connect</h2>
+        <p class="section-sub">Follow along and say hello.</p>
+        <div class="grid">
+          <a class="card" href="https://www.youtube.com/@codekudos" target="_blank" rel="noopener">
+            <span class="emoji">▶️</span>
+            <h3>YouTube</h3>
+            <p>Coding tutorials and build-alongs.</p>
+          </a>
+          <a class="card" href="https://www.instagram.com/codekudos" target="_blank" rel="noopener">
+            <span class="emoji">📸</span>
+            <h3>Instagram</h3>
+            <p>Updates and behind the scenes.</p>
+          </a>
+          <a class="card" href="https://ko-fi.com/codekudos" target="_blank" rel="noopener">
+            <span class="emoji">☕</span>
+            <h3>Ko-fi</h3>
+            <p>Support what we build.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="links">
+          <a href="./">Home</a>
+          <a href="video-trimmer/">Video Trimmer</a>
+          <a href="video-trimmer/privacy/">Privacy</a>
+          <a href="mailto:codekudos.contact@gmail.com">Contact</a>
+        </div>
+        <div>© <span id="year"></span> Code Kudos. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
